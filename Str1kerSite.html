@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Str1kerSite - GitHub Mirror</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin:0; padding:0;
+  background:linear-gradient(135deg,#0a0014 0%,#1a0033 100%);
+  color:#e9d5ff;
+  font-family:'Inter','Segoe UI',-apple-system,sans-serif;
+  min-height:100vh;
+  display:flex; align-items:center; justify-content:center;
+}
+.card {
+  background:rgba(15,5,30,.7); backdrop-filter:blur(18px);
+  border:1px solid rgba(167,139,250,.25); border-radius:18px;
+  padding:36px 32px; max-width:540px; width:90%;
+  box-shadow:0 20px 60px rgba(0,0,0,.5);
+}
+.kind {
+  display:inline-block; padding:4px 10px;
+  background:rgba(139,92,246,.15); border:1px solid rgba(139,92,246,.4);
+  border-radius:999px; font-size:.7rem; letter-spacing:1px;
+  text-transform:uppercase; color:#c4b5fd; margin-bottom:14px;
+}
+h1 {
+  font-size:1.9rem; margin:0 0 8px; color:#fff;
+  letter-spacing:-.02em;
+}
+.repo-url {
+  font-family:'JetBrains Mono','Consolas',monospace;
+  font-size:.78rem; color:#a78bfa; word-break:break-all;
+  margin-bottom:20px;
+}
+p { line-height:1.65; margin:0 0 18px; color:#e9d5ff; }
+.actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+a.btn {
+  display:inline-flex; align-items:center; gap:8px;
+  padding:11px 18px; border-radius:10px;
+  font-size:.92rem; font-weight:500; text-decoration:none;
+  border:1px solid rgba(167,139,250,.3);
+  background:rgba(139,92,246,.1); color:#fff;
+  transition:all .2s ease;
+}
+a.btn:hover {
+  background:rgba(139,92,246,.25);
+  border-color:rgba(167,139,250,.6);
+  transform:translateY(-1px);
+}
+a.btn.primary {
+  background:linear-gradient(135deg,#7c3aed,#a78bfa);
+  border-color:transparent;
+}
+.footnote {
+  margin-top:22px; padding-top:18px;
+  border-top:1px solid rgba(167,139,250,.15);
+  font-size:.75rem; color:#a78bfa; line-height:1.5;
+}
+.footnote code { background:rgba(0,0,0,.4); padding:2px 6px; border-radius:4px; font-family:monospace; }
+</style>
+</head>
+<body>
+<main class="card">
+  <span class="kind">Static Site</span>
+  <h1>Str1kerSite</h1>
+  <div class="repo-url">https://github.com/S1l3ntStr1ke87/Str1kerSite</div>
+  <p>Multi-page static site (1,200+ files). Too big to bundle into a single HTML; assets folder is preserved.</p>
+  <p>The full source has been cloned into <code>GitHub/Str1kerSite/</code>. All assets are accessible there for browsing or future jsDelivr CDN serving.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/S1l3ntStr1ke87/Str1kerSite" target="_blank" rel="noopener">View on GitHub</a>
+    <a class="btn" href="Str1kerSite/" target="_blank">Browse local folder</a>
+    <a class="btn" href="https://cdn.jsdelivr.net/gh/USERNAME/REPO@main/GitHub/Str1kerSite/" target="_blank" rel="noopener">jsDelivr CDN URL</a>
+  </div>
+  <div class="footnote">
+    <strong>jsDelivr access:</strong> if this <code>GitHub/</code> folder is pushed to a public GitHub repo, replace the
+    <code>USERNAME/REPO@main</code> placeholder in the link above with your fork (e.g.
+    <code>https://cdn.jsdelivr.net/gh/USERNAME/REPO@main/GitHub</code>). Files inside the repo become reachable as
+    <code>https://cdn.jsdelivr.net/gh/USERNAME/REPO@main/GitHub/&lt;repo&gt;/&lt;path&gt;</code>.
+  </div>
+</main>
+</body>
+</html>
